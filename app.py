@@ -18,7 +18,8 @@ def init_tables():
     baza.create_category_table()
     baza.create_products_table()
     baza.create_cart_table()
-
+    baza.create_user_table()
+    
 @dp.message(F.text)
 async def echo_test(message: Message):
     await message.answer('Handler OK')
